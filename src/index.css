@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent: #e9a517;
+  --accent-dim: rgba(233, 165, 23, 0.12);
+  --card-bg: #ffffff;
+  --sidebar-bg: #1c1412;
+  --theme-bg: #f5f0e8;
+  --text-main: #111827;
+  --text-sec: rgba(0, 0, 0, 0.5);
+  --text-mid: rgba(0, 0, 0, 0.75);
+  --border: rgba(0, 0, 0, 0.1);
+  --border-m: rgba(0, 0, 0, 0.18);
+  --sb-text-sec: rgba(255, 255, 255, 0.55);
+  --sb-text-mid: rgba(255, 255, 255, 0.8);
+  --sb-border: rgba(255, 255, 255, 0.08);
+  --radius: 24px;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.07), 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-hov: 0 4px 20px rgba(0, 0, 0, 0.12);
+  --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Roboto Condensed', sans-serif;
+  background: var(--theme-bg);
+  overflow: hidden;
+}
+
+@keyframes fadeUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0.3;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0.3;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fade-up {
+  animation: fadeUp 0.35s ease both;
+}
+.fade-up:nth-child(1) {
+  animation-delay: 0.05s;
+}
+.fade-up:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.fade-up:nth-child(3) {
+  animation-delay: 0.15s;
+}
+.fade-up:nth-child(4) {
+  animation-delay: 0.2s;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 3px;
+}
+
+input[type='color'] {
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
